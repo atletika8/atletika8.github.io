@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>La Vista — кофейня в Каспийске</title>
+<meta name="claude:search" content="Одностраничный сайт кофейни La Vista в Каспийске: о кофейне, меню, преимущества, отзывы и контакты. Белый фон, глубокий бордовый и лёгкий новогодний акцент. Похож на лендинг кофейни или кафе.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#6D1F2F;--gs:#F7ECE8;--r:#C9974A;--bg:#fff;--tx:#2b1d1a;--mu:#7a655f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff;--tx:#2b1d1a}}
+:root[data-theme="dark"]{--bg:#fff;--tx:#2b1d1a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--g);line-height:1.2;margin:0}
+section{padding:64px 20px}
+.w{max-width:1040px;margin:0 auto}
+h2{font-size:clamp(28px,5vw,38px);text-align:center;margin-bottom:12px}
+h2::after{content:"";display:block;width:36px;height:2px;background:var(--r);margin:12px auto 0}
+.lead{text-align:center;color:var(--mu);max-width:620px;margin:16px auto 32px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--gs)}
+header .w{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.logo{font:700 20px 'Playfair Display',serif;color:var(--g);text-decoration:none}
+nav{display:none;gap:22px}
+nav a{color:var(--tx);text-decoration:none;font-size:15px;transition:color .2s}
+nav a:hover{color:var(--g)}
+@media(min-width:768px){nav{display:flex}}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--g);transition:transform .2s,background .2s,color .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(109,31,47,.25)}
+.b1{background:var(--g);color:#fff}
+.b1:hover{background:#561523}
+.b2{background:#fff;color:var(--g)}
+.b2:hover{background:var(--gs)}
+.ph{background:linear-gradient(135deg,#F7ECE8,#ecd3cb);color:var(--g);display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;opacity:.95}
+.hero{position:relative;padding:0;min-height:88vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero .ph{position:absolute;inset:0;background:linear-gradient(135deg,#4f1422,#7d2a38 55%,#a8625a)}
+.hero .in{position:relative;text-align:center;padding:90px 20px 60px;background:rgba(255,255,255,.95);border-radius:20px;margin:20px;max-width:560px}
+.hero h1{font-size:clamp(44px,10vw,72px)}
+.hero h1 i{font-style:normal;font-size:.5em;color:var(--g);vertical-align:super;margin-left:6px}
+.hero p{font-size:20px;color:var(--mu);margin:8px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.lights{position:absolute;top:0;left:0;width:100%;height:46px;z-index:2}
+.lights circle{fill:#F6E3C8}
+.lights circle.r{fill:var(--r);stroke:none}
+.lights circle{animation:tw 5s ease-in-out infinite}
+.lights circle:nth-child(2n){animation-delay:1.7s}.lights circle:nth-child(3n){animation-delay:3.1s}
+@keyframes tw{50%{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.lights circle{animation:none}}
+.about{text-align:center;font-size:18px;max-width:680px;margin:20px auto 0}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid.m{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--gs);border-radius:16px;padding:24px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(109,31,47,.14)}
+.card h3{font-size:22px;margin-bottom:10px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:4px 0;color:var(--tx)}
+.card li{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px dashed rgba(109,31,47,.2);padding:8px 0}.card li:last-child{border-bottom:0}.card li b{color:var(--g);white-space:nowrap}.card li em{display:block;font-style:normal;font-size:13px;color:var(--mu);line-height:1.4;margin-top:2px}.card li.n{display:block;color:var(--mu);font-size:14px}
+.more{text-align:center;margin-top:32px}
+.adv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(min-width:768px){.adv{grid-template-columns:repeat(4,1fr)}}
+.adv .card{text-align:center}
+.ic{width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:24px}
+.adv .card h3{font-size:17px}
+.alt{background:#fdf9f7}
+.rv{display:grid;gap:16px}
+@media(min-width:768px){.rv{grid-template-columns:repeat(3,1fr)}}
+blockquote{margin:0;background:var(--gs);border-radius:16px;padding:24px;position:relative;font-style:italic}
+blockquote::before{content:"“";font:700 48px 'Playfair Display',serif;color:var(--g);position:absolute;top:2px;left:16px;line-height:1}
+blockquote p{margin:14px 0 0}
+.ct{display:grid;gap:24px;max-width:520px;margin:0 auto;text-align:center}
+.ct dl{margin:0 0 20px}
+.ct dt{font-weight:600;color:var(--g);margin-top:14px}
+.ct dd{margin:2px 0 0}
+.ct a.t{color:var(--tx);font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--r);margin-right:6px}
+small{color:var(--mu)}
+.map{min-height:260px;border-radius:16px}
+footer{background:var(--g);color:#fff;text-align:center;padding:32px 20px}
+footer a{color:#fff}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">La Vista</a>
+<nav><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav></div></header>
+
+<section class="hero" id="top">
+<div class="ph"></div>
+<svg class="lights" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 6 Q50 30 100 10 T200 10 T300 10 T400 8" fill="none" stroke="#F6E3C8" stroke-width="1.2"/>
+<circle cx="25" cy="20" r="4"/><circle class="r" cx="62" cy="24" r="3"/><circle cx="100" cy="12" r="4"/><circle cx="150" cy="22" r="4"/><circle cx="200" cy="12" r="4"/><circle cx="250" cy="22" r="4"/><circle cx="300" cy="12" r="4"/><circle cx="350" cy="22" r="4"/><circle cx="388" cy="12" r="4"/></svg>
+<div class="in">
+<h1>La Vista<i>❄</i></h1>
+<p>Кофейня в Каспийске</p>
+<div class="cta"><a class="btn b1" href="#contacts">Забронировать столик</a><a class="btn b2" href="https://wa.me/c/79618340111" target="_blank" rel="noopener">Смотреть меню</a></div>
+</div></section>
+
+<section id="about"><div class="w">
+<h2>О нас</h2>
+<p class="about">В La Vista мы варим кофе из свежеобжаренного зерна и создаём уютную атмосферу для встреч, работы и спокойных выходных. Стильный интерьер и летняя веранда — отличное место, чтобы остановиться и выдохнуть.</p>
+</div></section>
+
+<section id="menu" class="alt"><div class="w">
+<h2>Меню</h2>
+<div class="grid m" style="margin-top:32px">
+<div class="card"><h3>Кофе</h3><ul><li><span>Капучино</span><b>от 250 ₽</b></li><li class="n">Кофе навынос. Остальные напитки — уточняйте или смотрите в каталоге WhatsApp.</li></ul></div>
+<div class="card"><h3>Завтраки</h3><ul>
+<li><span>Английский завтрак<em>говяжьи сосиски, глазунья из 2 яиц, шампиньоны, черри, фасоль в томатном соусе, микс салата, хлеб ц/з</em></span><b>650 ₽</b></li>
+<li><span>Итальянский завтрак<em>омлет с ветчиной из индейки, пармезаном, черри, микс салата, хлеб ц/з</em></span><b>650 ₽</b></li>
+<li><span>Скрэмбл<em>яичница-болтунья с авокадо и черри, хлеб ц/з</em></span><b>620 ₽</b></li>
+<li><span>Скрэмбл с лососем<em>со слабосолёным лососем, авокадо и черри, хлеб ц/з</em></span><b>720 ₽</b></li>
+<li><span>Дагестанский завтрак<em>калмыцкий чай, цельнозерновые пышки, жареный картофель с сушёной колбасой, брынза, сливочное масло, яйцо</em></span><b>650 ₽</b></li>
+<li><span>Шакшука<em>яйца, томаты, болгарский перец, лук, творожный сыр</em></span><b>580 ₽</b></li>
+<li><span>Омлет с лососем<em>свежий лосось, авокадо, салат, черри, пармезан, хлеб ц/з</em></span><b>750 ₽</b></li>
+<li><span>Камчатский завтрак<em>лосось, креветки, помидоры, яйца, соус спайси, икра тобико</em></span><b>770 ₽</b></li></ul></div>
+<div class="card"><h3>Сырники и блины</h3><ul>
+<li><span>Сырники с ягодами, сметаной и джемом</span><b>500 ₽</b></li>
+<li><span>Сырники с ягодами и шоколадом</span><b>570 ₽</b></li>
+<li><span>Сырники маковые в манговом соусе</span><b>570 ₽</b></li>
+<li><span>Блины с шоколадом и ягодами</span><b>500 ₽</b></li>
+<li><span>Блины с карамельным кремом и миндальными лепестками</span><b>400 ₽</b></li>
+<li><span>Блины в манговом соусе</span><b>400 ₽</b></li></ul></div>
+<div class="card"><h3>Каши</h3><ul>
+<li><span>Овсяная каша на молоке</span><b>200 ₽</b></li>
+<li><span>Рисовая каша на молоке</span><b>200 ₽</b></li></ul></div>
+<div class="card"><h3>Добавки к кашам</h3><ul>
+<li><span>Альтернативное молоко</span><b>50 ₽</b></li>
+<li><span>Миндальный урбеч</span><b>135 ₽</b></li>
+<li><span>Ягодный джем</span><b>80 ₽</b></li>
+<li><span>Ягоды</span><b>200 ₽</b></li></ul></div>
+<div class="card"><h3>Супы и брускетты</h3><ul>
+<li><span>Том Ям</span><b>700 ₽</b></li>
+<li><span>Чечевичный суп</span><b>380 ₽</b></li>
+<li><span>Брускетта с курицей</span><b>650 ₽</b></li>
+<li><span>Брускетта с лососем</span><b>750 ₽</b></li></ul></div>
+<div class="card"><h3>Паста</h3><ul>
+<li><span>Фетучини с курицей и грибами в сливочном соусе</span><b>620 ₽</b></li>
+<li><span>Фетучини с лососем в сливочном соусе</span><b>700 ₽</b></li>
+<li><span>Фетучини с креветками в сливочном соусе</span><b>700 ₽</b></li></ul></div>
+<div class="card"><h3>Салаты</h3><ul>
+<li><span>Салат с хрустящими баклажанами<em>в кисло-сладком соусе, с помидорами, миксом салата, творожным сыром</em></span><b>550 ₽</b></li>
+<li><span>Салат с креветками и киноа<em>мякоть апельсина, микс салата, черри, ореховый соус</em></span><b>650 ₽</b></li>
+<li><span>Греческий салат<em>помидоры, огурцы, болгарский перец, фета, маслины, лимон, прованские травы, оливковое масло</em></span><b>500 ₽</b></li></ul></div>
+<div class="card"><h3>Боулы</h3><ul>
+<li><span>Боул с лососем<em>слабосолёный лосось, киноа, яйцо, микс салата, кукуруза, черри, лимон, кедровые орешки, семечки, кунжут, соус на выбор</em></span><b>770 ₽</b></li>
+<li><span>Боул с курицей<em>запечённая курица, гречка, авокадо, яйцо, микс салата, черри, кедровые орешки, семечки, кунжут, соус на выбор</em></span><b>670 ₽</b></li>
+<li><span>Боул с креветками<em>обжаренные креветки, киноа, морковь, огурец, авокадо, черри, авторский соус</em></span><b>770 ₽</b></li></ul></div>
+<div class="card"><h3>Закуски и сэндвичи</h3><ul>
+<li><span>Картошка фри / по-деревенски</span><b>200 ₽</b></li>
+<li><span>Наггетсы</span><b>450 ₽</b></li>
+<li><span>Ланч<em>сэндвич с индейкой, картошка фри, чай</em></span><b>400 ₽</b></li>
+<li><span>Креветки тигровые темпура<em>с соусом спайси</em></span><b>550 ₽</b></li>
+<li><span>Соус кетчуп / сырный</span><b>50 ₽</b></li>
+<li><span>Сэндвич с индейкой<em>творожный сыр, помидор, огурец, салат, хлеб белый/чёрный</em></span><b>300 ₽</b></li>
+<li><span>Сэндвич с лососем<em>творожный сыр, помидор, огурец, салат, хлеб белый/чёрный</em></span><b>480 ₽</b></li></ul></div>
+<div class="card"><h3>Десерты</h3><ul>
+<li><span>Бельгийские вафли<em>с бельгийским шоколадом, мороженым и ягодами</em></span><b>580 ₽</b></li>
+<li><span>Шоколадный фондан</span><b>500 ₽</b></li>
+<li class="n">Витрина в ассортименте</li></ul></div>
+<div class="card"><h3>Можно добавить</h3><ul>
+<li><span>Хлеб тостовый, 2 ломтика</span><b>30 ₽</b></li>
+<li><span>Творожный сыр, 50 г</span><b>100 ₽</b></li>
+<li><span>Сметана, 50 г</span><b>50 ₽</b></li>
+<li><span>Сосиска</span><b>150 ₽</b></li>
+<li><span>Лосось, 50 г</span><b>250 ₽</b></li>
+<li><span>Яйцо (пашот, глазунья)</span><b>60 ₽</b></li>
+<li><span>Авокадо, половинка</span><b>180 ₽</b></li>
+<li><span>Пышки, 4 шт</span><b>180 ₽</b></li>
+<li><span>Индейка, 30 г</span><b>150 ₽</b></li>
+<li><span>Сырник, 1 шт</span><b>120 ₽</b></li>
+<li><span>Мёд, 50 мл</span><b>250 ₽</b></li>
+<li><span>Калмыцкий чай, 300 мл</span><b>200 ₽</b></li>
+<li><span>Ягоды</span><b>200 ₽</b></li></ul></div>
+</div>
+<div class="more"><a class="btn b1" href="https://wa.me/c/79618340111" target="_blank" rel="noopener">Полное меню в WhatsApp</a></div>
+</div></section>
+
+<section id="reviews"><div class="w">
+<h2>Отзывы</h2>
+<p class="lead">Рейтинг 4.6/5 на Яндекс Картах</p>
+<div class="rv">
+<blockquote><p>Свежее зерно чувствуется с первого глотка. Кофе очень вкусный.</p></blockquote>
+<blockquote><p>Стильный интерьер, приятно сидеть с ноутбуком или с друзьями.</p></blockquote>
+<blockquote><p>Вкусно, но в часы пик иногда приходится немного подождать — оно того стоит.</p></blockquote>
+</div></div></section>
+
+<section id="contacts"><div class="w">
+<h2>Контакты</h2>
+<div class="ct" style="margin-top:32px">
+<div>
+<dl>
+<dt>Адрес</dt><dd>г. Каспийск, ул. Ленина, 19 (1 этаж)</dd>
+<dt>Часы работы</dt><dd><span class="dot"></span>Ежедневно 08:00–23:00<br><small>В зимний период возможны изменения</small></dd>
+<dt>Телефон / WhatsApp</dt><dd><a class="t" href="tel:+79618340111">+7 (961) 834-01-11</a></dd>
+</dl>
+<div class="cta">
+<a class="btn b1" href="https://wa.me/79618340111" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<a class="btn b2" href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2019%20La%20Vista" target="_blank" rel="noopener">Построить маршрут</a>
+</div></div>
+</div></div></section>
+
+<footer>
+<p>© <span id="y">2026</span> La Vista, Каспийск</p>
+<p><a href="https://wa.me/79618340111" target="_blank" rel="noopener">WhatsApp</a></p>
+<p id="ny" hidden>С Новым годом! 🎄</p>
+</footer>
+<script>
+var d=new Date();document.getElementById('y').textContent=d.getFullYear();
+if(d.getMonth()===11||d.getMonth()===0)document.getElementById('ny').hidden=false;
+</script>
+</body>
+</html>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
